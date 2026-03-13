@@ -124,7 +124,7 @@ const LIMITS = {
     OilPressureMin:13,
     OilPressureMax:60,
     OilTemp:140,
-    Vibration:4.0,
+    Vibration:3.8,
     FuelFlow:5160
 };
 
@@ -138,7 +138,7 @@ function generateInputs(){
         div.innerHTML=`
 <h3>Cycle ${i}</h3>
 EGT (°C)
-<input type="number" id="egt${i}" value="700"><br><br>
+<input type="number" id="egt${i}" value="850"><br><br>
 N1 RPM
 <input type="number" id="n1${i}" value="5200"><br><br>
 N2 RPM
@@ -148,7 +148,7 @@ Oil Pressure
 Oil Temp
 <input type="number" id="ot${i}" value="120"><br><br>
 Vibration
-<input type="number" step="0.1" id="vib${i}" value="3.2"><br><br>
+<input type="number" step="0.1" id="vib${i}" value="1.5"><br><br>
 Fuel Flow (FFPH)
 <input type="number" id="ff${i}" value="5000">
 `;
